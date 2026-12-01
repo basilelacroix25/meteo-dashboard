@@ -1,34 +1,34 @@
 {
-  "updated_utc": "2026-12-01T05:38:18.360536+00:00",
+  "updated_utc": "2026-12-01T05:53:02.222438+00:00",
   "rooms": {
     "Séjour": {
-      "Temperature": 22,
+      "Temperature": 22.1,
       "Humidity": 43,
-      "CO2": 716,
+      "CO2": 748,
       "Noise": 34,
-      "Pressure": 1026.9
+      "Pressure": 1026.8
     },
     "Extérieur": {
-      "Temperature": 8.9,
-      "Humidity": 73
+      "Temperature": 8.8,
+      "Humidity": 72
     },
     "Cuisine": {
-      "Temperature": 22.3,
+      "Temperature": 22.4,
       "Humidity": 42,
-      "CO2": 625
+      "CO2": 651
     },
     "Anémomètre": {
       "WindStrength": 1,
-      "WindAngle": 90,
+      "WindAngle": 28,
       "GustStrength": 2,
-      "GustAngle": 112
+      "GustAngle": 30
     },
     "Chambre": {
       "Temperature": 22.2,
       "Humidity": 44,
-      "CO2": 1803,
+      "CO2": 1822,
       "Noise": 32,
-      "Pressure": 1025.3,
+      "Pressure": 1025.2,
       "health_idx": 2
     }
   }
