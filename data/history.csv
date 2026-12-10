@@ -197197,3 +197197,17 @@ timestamp_utc,module,metric,value
 2026-12-10T23:35:58+00:00,Chambre,Noise,32
 2026-12-10T23:35:58+00:00,Chambre,Pressure,1010.1
 2026-12-10T23:35:58+00:00,Chambre,health_idx,0
+2026-12-10T23:53:02+00:00,Séjour,Temperature,20.3
+2026-12-10T23:53:02+00:00,Séjour,Humidity,50
+2026-12-10T23:53:02+00:00,Séjour,CO2,486
+2026-12-10T23:53:02+00:00,Séjour,Noise,32
+2026-12-10T23:53:02+00:00,Séjour,Pressure,1011.9
+2026-12-10T23:52:53+00:00,Extérieur,Temperature,11
+2026-12-10T23:52:53+00:00,Extérieur,Humidity,80
+2026-12-10T23:52:41+00:00,Cuisine,Temperature,21.1
+2026-12-10T23:52:41+00:00,Cuisine,Humidity,45
+2026-12-10T23:52:41+00:00,Cuisine,CO2,390
+2026-12-10T23:53:00+00:00,Anémomètre,WindStrength,1
+2026-12-10T23:53:00+00:00,Anémomètre,WindAngle,153
+2026-12-10T23:53:00+00:00,Anémomètre,GustStrength,3
+2026-12-10T23:53:00+00:00,Anémomètre,GustAngle,241
