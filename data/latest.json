@@ -1,12 +1,12 @@
 {
-  "updated_utc": "2026-12-16T13:08:41.922441+00:00",
+  "updated_utc": "2026-12-16T13:23:13.039578+00:00",
   "rooms": {
     "Chambre": {
       "Temperature": 22.4,
       "Humidity": 43,
-      "CO2": 706,
-      "Noise": 44,
-      "Pressure": 1021.1,
+      "CO2": 738,
+      "Noise": 32,
+      "Pressure": 1020.7,
       "health_idx": 0
     }
   }
