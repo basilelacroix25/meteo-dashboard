@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-19T23:23:51.448148+00:00",
+  "updated_utc": "2026-12-19T23:27:45.604712+00:00",
   "rooms": {
     "Séjour": {
       "Temperature": 19.9,
@@ -26,9 +26,9 @@
     "Chambre": {
       "Temperature": 21.6,
       "Humidity": 42,
-      "CO2": 469,
-      "Noise": 35,
-      "Pressure": 991.6,
+      "CO2": 451,
+      "Noise": 34,
+      "Pressure": 991.7,
       "health_idx": 0
     }
   }
