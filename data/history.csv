@@ -231775,3 +231775,9 @@ timestamp_utc,module,metric,value
 2026-12-28T21:48:03+00:00,Chambre,Noise,32
 2026-12-28T21:48:03+00:00,Chambre,Pressure,1024.4
 2026-12-28T21:48:03+00:00,Chambre,health_idx,0
+2026-12-28T22:08:13+00:00,Chambre,Temperature,21.9
+2026-12-28T22:08:13+00:00,Chambre,Humidity,47
+2026-12-28T22:08:13+00:00,Chambre,CO2,499
+2026-12-28T22:08:13+00:00,Chambre,Noise,32
+2026-12-28T22:08:13+00:00,Chambre,Pressure,1024.5
+2026-12-28T22:08:13+00:00,Chambre,health_idx,0
